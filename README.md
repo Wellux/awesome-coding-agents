@@ -471,6 +471,7 @@ Run many coding agents at once without losing track.
 - **[openfde](https://github.com/memovai/openfde)** `★ 59` · AI workspace for forward-deployed engineers that runs Claude Code or Codex in task worktrees.
 - **[autoharness](https://github.com/codejunkie99/autoharness)** `★ 37` · macOS coding-agent control center that routes one objective to a loop, a swarm or a task graph.
 - **[coven-cave](https://github.com/OpenCoven/coven-cave)** `★ 32` · Native workspace for familiars, agent sessions, memory, tools and workflows.
+- **[cerium](https://github.com/CeriumHQ/cerium)** · Local-first desktop, browser and headless workspace where Claude Code, Codex, Cursor, OpenCode, Copilot, Devin and three more harnesses collaborate inside one thread with cross-lab diff review and mid-task failover.
 
 ### Mobile and web access
 
