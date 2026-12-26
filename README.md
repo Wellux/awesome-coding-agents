@@ -652,6 +652,7 @@ Feed agents the code and docs they need.
 - **[aoci-code](https://github.com/aoci-spec/aoci-code)** `★ 3.4k` · Persistent, Git-versioned map of a codebase and its database schema for coding agents to read.
 - **[SocratiCode](https://github.com/giancarloerra/SocratiCode)** `★ 3.4k` · Codebase intelligence with hybrid search and dependency graphs, as plugin, skill or MCP.
 - **[sdl-mcp](https://github.com/GlitterKill/sdl-mcp)** `★ 510` · Symbol-graph context layer that keeps coding agents inside a token budget.
+- **[ClickHouse Loom](https://github.com/ClickHouse/loom)** `★ 400` · Self-hosted context plane for coding agents combining shared team memory, internal docs linked to code, and a SCIP plus tree-sitter code graph over MCP (plus Loom Lite on PyPI).
 - **[compass](https://github.com/crabbuild/compass)** `★ 176` · Local-first knowledge graph engine for code and project artifacts, written in Rust.
 - **[tree-sitter-analyzer](https://github.com/aimasteracc/tree-sitter-analyzer)** `★ 61` · Code-intelligence MCP for AI agents with call graphs and blast radius across 13 languages.
 - **[IntentGraph](https://github.com/Raytracer76/IntentGraph)** `★ 27` · Turns a codebase into queryable function-level dependencies for AI coding agents.
