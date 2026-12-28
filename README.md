@@ -3,7 +3,7 @@
   <img alt="Awesome Coding Agents: Claude Code, Codex, OpenCode, Pi and Herdr with setups, parallel sessions, loops, code context, usage and guides." src=".github/assets/header-hell.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="544 repos" src="https://img.shields.io/badge/repos-544-1B8DBE?style=flat-square"> <img alt="9 categories" src="https://img.shields.io/badge/categories-9-1B8DBE?style=flat-square"> <img alt="6.3M stars combined" src="https://img.shields.io/badge/stars_combined-6.3M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-26" src="https://img.shields.io/badge/updated-2026--12--26-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="544 repos" src="https://img.shields.io/badge/repos-544-1B8DBE?style=flat-square"> <img alt="9 categories" src="https://img.shields.io/badge/categories-9-1B8DBE?style=flat-square"> <img alt="6.3M stars combined" src="https://img.shields.io/badge/stars_combined-6.3M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-28" src="https://img.shields.io/badge/updated-2026--12--28-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
 
 <h3 align="center">Coding agents, and everything that keeps them on track.</h3>
 
@@ -37,8 +37,8 @@ No time for 544 repos? Start with these 4, one per role. Add the rest when you f
 
 | Role | Pick | Why |
 |:--|:--|:--|
-| **Agent** | [opencode](https://github.com/anomalyco/opencode) `★ 236.4k` | Open-source terminal coding agent with build and plan agents and a desktop app |
-| **Spec** | [spec-kit](https://github.com/github/spec-kit) `★ 157k` | Write the spec and task plan first so the agent builds the right thing |
+| **Agent** | [opencode](https://github.com/anomalyco/opencode) `★ 237k` | Open-source terminal coding agent with build and plan agents and a desktop app |
+| **Spec** | [spec-kit](https://github.com/github/spec-kit) `★ 157.3k` | Write the spec and task plan first so the agent builds the right thing |
 | **Parallel** | [vibe-kanban](https://github.com/BloopAI/vibe-kanban) `★ 29.1k` | Run several coding agents side by side from one kanban board |
 | **Review** | [pr-agent](https://github.com/The-PR-Agent/pr-agent) `★ 17.3k` | Reviews each pull request the agents open before you merge it |
 
@@ -67,17 +67,17 @@ The agents that read, write and ship code with you.
 
 ### Terminal agents
 
-- **[opencode](https://github.com/anomalyco/opencode)** `★ 236.4k` · **Top pick.** Open-source coding agent for the terminal, any model.
-- **[claude-code](https://github.com/anthropics/claude-code)** `★ 160.5k` · **Top pick.** Anthropic's agentic coding tool in the terminal.
-- **[codex](https://github.com/openai/codex)** `★ 140.1k` · **Top pick.** OpenAI's lightweight coding agent that runs in your terminal.
+- **[opencode](https://github.com/anomalyco/opencode)** `★ 237k` · **Top pick.** Open-source coding agent for the terminal, any model.
+- **[claude-code](https://github.com/anthropics/claude-code)** `★ 160.7k` · **Top pick.** Anthropic's agentic coding tool in the terminal.
+- **[codex](https://github.com/openai/codex)** `★ 140.3k` · **Top pick.** OpenAI's lightweight coding agent that runs in your terminal.
 - **[gemini-cli](https://github.com/google-gemini/gemini-cli)** `★ 110.3k` · Open-source AI agent that brings Gemini into your terminal.
 - **[openinterpreter](https://github.com/openinterpreter/openinterpreter)** `★ 69.1k` · Coding agent for open models such as Kimi K3 and GLM 5.3.
-- **[goose](https://github.com/aaif-goose/goose)** `★ 58.2k` · Open-source, extensible AI agent that installs, executes, edits and tests code with any LLM.
+- **[goose](https://github.com/aaif-goose/goose)** `★ 58.3k` · Open-source, extensible AI agent that installs, executes, edits and tests code with any LLM.
 - **[aider](https://github.com/Aider-AI/aider)** `★ 50.6k` · AI pair programming in the terminal with Claude, GPT, Gemini, Llama and other models.
 - **[Codewhale](https://github.com/codewhale-hq/Codewhale)** `★ 41.3k` · Rust terminal coding agent that works with any model and runs multiple agents per task.
 - **[qwen-code](https://github.com/QwenLM/qwen-code)** `★ 31.6k` · Open-source AI coding agent that lives in your terminal.
 - **[grok-build](https://github.com/xai-org/grok-build)** `★ 28.4k` · SpaceXAI's coding agent harness with a fullscreen, mouse-interactive, extensible terminal UI.
-- **[jcode](https://github.com/1jehuang/jcode)** `★ 24.1k` · Rust coding agent harness for terminal workflows that run several agents at once.
+- **[jcode](https://github.com/1jehuang/jcode)** `★ 24.2k` · Rust coding agent harness for terminal workflows that run several agents at once.
 - **[prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** `★ 23.3k` · Self-improving RLM agent for coding workflows and long-running autonomous tasks.
 - **[MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code)** `★ 13.8k` · Coding agent CLI from the Xiaomi MiMo team where models and agents co-evolve.
 - **[copilot-cli](https://github.com/github/copilot-cli)** `★ 11.6k` · Brings the Copilot coding agent to the terminal.
@@ -97,9 +97,9 @@ The agents that read, write and ship code with you.
 - **[loushang](https://github.com/zhnt/loushang)** `★ 2.1k` · Python coding harness and terminal workbench with model routing, sessions and tool governance.
 - **[ntegrals/10x](https://github.com/ntegrals/10x)** `★ 1.4k` · Self-hosted open-source coding agent with multi-step Superpowers, model routing and BYOK.
 - **[easy-agent](https://github.com/ConardLi/easy-agent)** `★ 1k` · Terminal coding agent with permission rules, OS sandboxing, MCP, skills and sub-agents.
-- **[caveman-code](https://github.com/caveman-ai/caveman-code)** `★ 984` · Runs a coding agent as a desktop, CLI, web or mobile app built on Harness.
-- **[omni-engineer](https://github.com/Doriandarko/omni-engineer)** `★ 863` · Console-based AI developer assistant, successor to Claude Engineer, with multi-file editing.
-- **[t1code](https://github.com/maria-rcks/t1code)** `★ 573` · Terminal UI for running coding agents, a T3 Code-style client in the shell.
+- **[caveman-code](https://github.com/caveman-ai/caveman-code)** `★ 987` · Runs a coding agent as a desktop, CLI, web or mobile app built on Harness.
+- **[omni-engineer](https://github.com/Doriandarko/omni-engineer)** `★ 862` · Console-based AI developer assistant, successor to Claude Engineer, with multi-file editing.
+- **[t1code](https://github.com/maria-rcks/t1code)** `★ 575` · Terminal UI for running coding agents, a T3 Code-style client in the shell.
 - **[memdoor](https://github.com/guregodevo/memdoor)** `★ 461` · Open-source terminal coding agent that spreads work across a team of small models.
 - **[klaatcode](https://github.com/KlaatAI/klaatcode)** `★ 343` · Open-source terminal coding agent that picks a model per task across Claude, GPT and DeepSeek.
 - **[bbarit-agent-oss](https://github.com/bbarit/bbarit-agent-oss)** `★ 151` · Rust terminal coding agent for 15+ LLM providers, an alternative to Claude Code and Codex.
@@ -126,7 +126,7 @@ The agents that read, write and ship code with you.
 
 ### Autonomous software engineers
 
-- **[OpenHands](https://github.com/OpenHands/OpenHands)** `★ 96.4k` · Platform for AI-driven software development with autonomous coding agents.
+- **[OpenHands](https://github.com/OpenHands/OpenHands)** `★ 96.5k` · Platform for AI-driven software development with autonomous coding agents.
 - **[gpt-pilot](https://github.com/Pythagora-io/gpt-pilot)** `★ 33.6k` · AI developer agent that writes code for whole apps.
 - **[SWE-agent](https://github.com/SWE-agent/SWE-agent)** `★ 21k` · Takes a GitHub issue and tries to fix it on its own with the language model of your choice.
 - **[DeepCode](https://github.com/HKUDS/DeepCode)** `★ 17k` · Open agentic coding with agent harness, loop engineering and multi-agent orchestration.
@@ -142,7 +142,7 @@ The agents that read, write and ship code with you.
 
 ### Prompt-to-app builders
 
-- **[ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)** `★ 41.5k` · Clones a website with one command using AI coding agents.
+- **[ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)** `★ 41.6k` · Clones a website with one command using AI coding agents.
 - **[open-lovable](https://github.com/firecrawl/open-lovable)** `★ 29.1k` · Clones any website and recreates it as a modern React app.
 - **[llamacoder](https://github.com/Nutlope/llamacoder)** `★ 7.2k` · Open-source Claude Artifacts clone built on Llama 3.1 405B.
 - **[fragments](https://github.com/e2b-dev/fragments)** `★ 6.4k` · Open-source Next.js template for building apps fully generated by AI.
@@ -156,7 +156,7 @@ The agents that read, write and ship code with you.
 
 ### Rebuilt and dissected agents
 
-- **[claw-code](https://github.com/ultraworkers/claw-code)** `★ 194.1k` · Public Rust implementation of the claw CLI agent harness, now kept as an agent-maintained exhibit.
+- **[claw-code](https://github.com/ultraworkers/claw-code)** `★ 194k` · Public Rust implementation of the claw CLI agent harness, now kept as an agent-maintained exhibit.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -168,11 +168,11 @@ Pi, a hackable coding agent, and Herdr, a terminal workspace for agents, each wi
 
 ### Pi ecosystem
 
-- **[pi](https://github.com/earendil-works/pi)** `★ 129.7k` · **Top pick.** Agent toolkit with a unified LLM API, agent loop, TUI and the pi coding agent CLI.
+- **[pi](https://github.com/earendil-works/pi)** `★ 130k` · **Top pick.** Agent toolkit with a unified LLM API, agent loop, TUI and the pi coding agent CLI.
 - **[nicobailon/pi-subagents](https://github.com/nicobailon/pi-subagents)** `★ 4.4k` · **Top pick.** Pi extension for async subagent delegation with truncation, artifacts and session sharing.
-- **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)** `★ 71.6k` · Agent CLI on senpi, a Pi fork, with an ultrawork keyword that plans, builds and checks each task.
-- **[oh-my-pi](https://github.com/can1357/oh-my-pi)** `★ 42k` · Fork of the Pi coding agent with the IDE wired in, built by Stencil Labs.
-- **[PI-Desktop](https://github.com/vastsa/PI-Desktop)** `★ 8.7k` · Local-first AI coding agent desktop on Electron, a Rust core and the pi harness.
+- **[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)** `★ 71.7k` · Agent CLI on senpi, a Pi fork, with an ultrawork keyword that plans, builds and checks each task.
+- **[oh-my-pi](https://github.com/can1357/oh-my-pi)** `★ 42.1k` · Fork of the Pi coding agent with the IDE wired in, built by Stencil Labs.
+- **[PI-Desktop](https://github.com/vastsa/PI-Desktop)** `★ 8.8k` · Local-first AI coding agent desktop on Electron, a Rust core and the pi harness.
 - **[thinkrail](https://github.com/JetBrains/thinkrail)** `★ 8.6k` · Lightweight IDE for vibe coding with pi that adapts to the way you work.
 - **[pi-autoresearch](https://github.com/davebcn87/pi-autoresearch)** `★ 8.6k` · Autonomous experiment loop extension for Pi.
 - **[SoL-Pi](https://github.com/NVlabs/SoL-Pi)** `★ 3.8k` · Pi extension with four efficiency mechanisms that cut repeated model turns and context replay.
@@ -184,19 +184,19 @@ Pi, a hackable coding agent, and Herdr, a terminal workspace for agents, each wi
 - **[PiDeck](https://github.com/ayuayue/PiDeck)** `★ 1.3k` · Electron desktop workbench that manages Pi, DSH and ACP agent sessions across local projects.
 - **[pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop)** `★ 1k` · Cross-platform desktop app that brings a Claude Code-style experience to the Pi coding agent.
 - **[pi-pocket](https://github.com/TannerMidd/pi-pocket)** `★ 1k` · Mobile-first multiplayer web app for running Pi coding agents from any device.
-- **[pi-llm-wiki](https://github.com/zosmaai/pi-llm-wiki)** `★ 652` · Self-maintaining, Obsidian-compatible wiki for pi that turns raw sources into linked notes.
+- **[pi-llm-wiki](https://github.com/zosmaai/pi-llm-wiki)** `★ 653` · Self-maintaining, Obsidian-compatible wiki for pi that turns raw sources into linked notes.
 - **[working-activity](https://github.com/ccch1mneyyy/working-activity)** `★ 629` · Animated working-status line extension for the pi CLI and DeepSeek Harness.
 - **[fusion-harness](https://github.com/disler/fusion-harness)** `★ 617` · Pi extension that fuses two to five frontier models into one architect and several builders.
-- **[pi-agent-dashboard](https://github.com/BlackBeltTechnology/pi-agent-dashboard)** `★ 371` · Shows live pi coding-agent sessions in a web dashboard with diffs, terminal and remote control.
+- **[pi-agent-dashboard](https://github.com/BlackBeltTechnology/pi-agent-dashboard)** `★ 372` · Shows live pi coding-agent sessions in a web dashboard with diffs, terminal and remote control.
 - **[PiDurableKit](https://github.com/finnvoor/PiDurableKit)** `★ 310` · Durable AI agents for Apple platforms, running pi-durable on JavaScriptCore with a Swift API.
 - **[RSI-Harness](https://github.com/CosmosMind-ai/RSI-Harness)** `★ 299` · Versionable, shareable agent harness built on the Pi coding agent with a Genome config layer.
-- **[pi-herdsman](https://github.com/boadij/pi-herdsman)** `★ 265` · Asynchronous Pi subagents and fleet orchestration with nested delegation for parallel coding agents.
+- **[pi-herdsman](https://github.com/boadij/pi-herdsman)** `★ 266` · Asynchronous Pi subagents and fleet orchestration with nested delegation for parallel coding agents.
 - **[pi2dsh](https://github.com/weijiafu14/pi2dsh)** `★ 226` · Compatibility layer that runs unmodified Pi extensions as native DeepSeek Harness plugins.
 - **[edxeth/pi-subagents](https://github.com/edxeth/pi-subagents)** `★ 136` · Multi-agent framework for Pi with background and foreground agents and forked context.
 - **[pi-typesafe](https://github.com/DevMortimer/pi-typesafe)** `★ 51` · TypeSafe decisions for Pi with a batched evaluation tool, terminal playground and typed API.
 - **[pi-cua](https://github.com/injaneity/pi-cua)** `★ 35` · Brings Pi coding sessions to Cua Spaces while workspace tools run on your own computers.
 - **[bunny-agent](https://github.com/buda-ai/bunny-agent)** `★ 29` · Coding agent built on Pi with a daily CLI, one-command remote sandboxes and an agent product kit.
-- **[eimg/helix](https://github.com/eimg/helix)** `★ 28` · Experimental agent orchestration loop built on Pi.
+- **[eimg/helix](https://github.com/eimg/helix)** `★ 29` · Experimental agent orchestration loop built on Pi.
 - **[Bunny-AI-Agent](https://github.com/abdu6666/Bunny-AI-Agent)** `★ 18` · Coding agent built on Pi with a CLI, remote sandboxes and a kit for building agent products.
 - **[jev-harness](https://github.com/PromtEngineer/jev-harness)** `★ 9` · Pi agent harness built around TypeSafe's Jev with a router, context picker, gate and verifier.
 - **[pi-plugins](https://github.com/doodledood/pi-plugins)** `★ 5` · Installable Pi extensions, a theme and setup profile templates.
@@ -204,26 +204,26 @@ Pi, a hackable coding agent, and Herdr, a terminal workspace for agents, each wi
 
 ### Herdr ecosystem
 
-- **[herdr](https://github.com/herdrdev/herdr)** `★ 56.5k` · **Top pick.** Rust terminal multiplexer and workspace manager built as the runtime for coding agents.
+- **[herdr](https://github.com/herdrdev/herdr)** `★ 56.7k` · **Top pick.** Rust terminal multiplexer and workspace manager built as the runtime for coding agents.
 - **[collie](https://github.com/AltanS/collie)** `★ 1.8k` · Mobile client for Herdr: a self-hosted PWA to drive Claude Code, Pi, Codex and OpenCode.
 - **[shepherdr](https://github.com/eliasstravik/shepherdr)** `★ 1.2k` · Herdr plugin that drives many coding agents on several machines from a phone or desktop.
 - **[herdr-reviewr](https://github.com/persiyanov/herdr-reviewr)** `★ 1.1k` · Herdr plugin that shows your agent's diff in a terminal pane and sends comments back to the agent.
-- **[herdr-annotate](https://github.com/plannotator/herdr-annotate)** `★ 852` · Herdr plugin to annotate terminal text, documents and agent replies and send feedback to the agent.
+- **[herdr-annotate](https://github.com/plannotator/herdr-annotate)** `★ 853` · Herdr plugin to annotate terminal text, documents and agent replies and send feedback to the agent.
 - **[herdrm](https://github.com/missuo/herdrm)** `★ 797` · Native macOS console for Herdr showing all coding agents and their live terminals.
-- **[herdr-file-viewer](https://github.com/smarzban/herdr-file-viewer)** `★ 748` · Git-aware, read-only file viewer for Herdr with a tree, content pane and diffs.
-- **[herdr-sidebar](https://github.com/alexarthurs/herdr-sidebar)** `★ 578` · VS Code-style sidebar for herdr with a file explorer and git source control.
+- **[file-viewer](https://github.com/smarzban/file-viewer)** `★ 760` · Git-aware, read-only file viewer for Herdr with a tree, content pane and diffs.
+- **[herdr-sidebar](https://github.com/alexarthurs/herdr-sidebar)** `★ 580` · VS Code-style sidebar for herdr with a file explorer and git source control.
 - **[herdr-remote](https://github.com/dcolinmorgan/herdr-remote)** `★ 462` · Monitors and drives herdr agents from the menu bar, a phone or Telegram.
-- **[herdr-plus](https://github.com/cloudmanic/herdr-plus)** `★ 388` · Herdr plugin that adds Projects and Quick Actions.
+- **[herdr-plus](https://github.com/cloudmanic/herdr-plus)** `★ 387` · Herdr plugin that adds Projects and Quick Actions.
 - **[herdr-browser](https://github.com/ogulcancelik/herdr-browser)** `★ 369` · Herdr plugin that renders a real Chromium view inside a pane and drives it over CDP.
-- **[herdr-auto-title](https://github.com/kryptamine/herdr-auto-title)** `★ 322` · Herdr plugin that names tabs and panes from current work, Git branch and Claude Code sessions.
-- **[dori-superagent](https://github.com/sisyphuslabs/dori-superagent)** `★ 306` · Runs a lead agent with parallel coding lanes and gated merges on the herdr harness.
+- **[herdr-auto-title](https://github.com/kryptamine/herdr-auto-title)** `★ 323` · Herdr plugin that names tabs and panes from current work, Git branch and Claude Code sessions.
+- **[dori-superagent](https://github.com/sisyphuslabs/dori-superagent)** `★ 307` · Runs a lead agent with parallel coding lanes and gated merges on the herdr harness.
 - **[herdr-board](https://github.com/nelsonPires5/herdr-board)** `★ 200` · Kanban board for herdr where cards are prompts dispatched to AI agents in visible panes.
-- **[herdr-agent-usage](https://github.com/levi-qiao/herdr-agent-usage)** `★ 173` · Herdr plugin that shows per-credential usage, context and cache for many coding agents.
+- **[herdr-agent-usage](https://github.com/levi-qiao/herdr-agent-usage)** `★ 174` · Herdr plugin that shows per-credential usage, context and cache for many coding agents.
 - **[herdr-hud](https://github.com/finna/herdr-hud)** `★ 135` · Floating desktop HUD for macOS and Windows to manage Herdr agents while gaming.
 - **[herdr-telegram-agents](https://github.com/permgps/herdr-telegram-agents)** `★ 100` · Herdr plugin that drives coding agents from Telegram with one topic per agent and live status.
 - **[omarchy-herdr](https://github.com/jankeesvw/omarchy-herdr)** `★ 65` · Shows herdr servers and their agents in the Omarchy bar, with a click to jump to one.
-- **[obsidian-herdr](https://github.com/AgriciDaniel/obsidian-herdr)** `★ 37` · Obsidian plugin that runs coding agent CLIs in persistent Herdr terminals with a vault bridge.
-- **[OmarchyRemote](https://github.com/gigq/OmarchyRemote)** `★ 14` · Touch shell for an Omarchy desktop with terminal, files, browser tabs and Herdr agents.
+- **[obsidian-herdr](https://github.com/AgriciDaniel/obsidian-herdr)** `★ 36` · Obsidian plugin that runs coding agent CLIs in persistent Herdr terminals with a vault bridge.
+- **[OmarchyRemote](https://github.com/gigq/OmarchyRemote)** `★ 15` · Touch shell for an Omarchy desktop with terminal, files, browser tabs and Herdr agents.
 - **[omarchy-herdr-hud](https://github.com/finna/omarchy-herdr-hud)** `★ 7` · Draggable Omarchy overlay to monitor and prompt Herdr agents without leaving a game.
 - **[herdx](https://github.com/dizzyd/herdx)** `★ 4` · macOS interface for herdr.
 
@@ -237,14 +237,14 @@ Configs, hooks and ports that make a harness yours.
 
 ### Claude Code setups and frameworks
 
-- **[ECC](https://github.com/affaan-m/ECC)** `★ 329k` · **Top pick.** Agent harness optimization system with skills, instincts, memory and research-first development.
-- **[gstack](https://github.com/garrytan/gstack)** `★ 145.8k` · **Top pick.** Garry Tan's Claude Code setup of 23 opinionated tools acting as CEO, designer, eng manager and QA.
-- **[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** `★ 41.4k` · Teams-first multi-agent orchestration for Claude Code.
-- **[claude-code-templates](https://github.com/davila7/claude-code-templates)** `★ 35.2k` · CLI for configuring and monitoring Claude Code with ready-made templates.
+- **[ECC](https://github.com/affaan-m/ECC)** `★ 330.5k` · **Top pick.** Agent harness optimization system with skills, instincts, memory and research-first development.
+- **[gstack](https://github.com/garrytan/gstack)** `★ 146.1k` · **Top pick.** Garry Tan's Claude Code setup of 23 opinionated tools acting as CEO, designer, eng manager and QA.
+- **[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** `★ 41.5k` · Teams-first multi-agent orchestration for Claude Code.
+- **[claude-code-templates](https://github.com/davila7/claude-code-templates)** `★ 35.3k` · CLI for configuring and monitoring Claude Code with ready-made templates.
 - **[SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework)** `★ 24k` · Configuration framework that adds specialized commands and cognitive personas to Claude Code.
 - **[gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)** `★ 10.1k` · Installer that configures several coding agents with memory, skills, MCP servers and personas.
 - **[claude-code-infrastructure-showcase](https://github.com/diet103/claude-code-infrastructure-showcase)** `★ 10.1k` · Example Claude Code infrastructure with skill auto-activation, hooks and agents.
-- **[WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code)** `★ 7.8k` · Claude Code toolkit of agents, commands, skills, rules and hooks.
+- **[WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code)** `★ 8k` · Claude Code toolkit of agents, commands, skills, rules and hooks.
 - **[claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase)** `★ 6.1k` · Example Claude Code project setup with hooks, skills, agents, commands and GitHub Actions.
 - **[claude-code-workflows](https://github.com/OneRedOak/claude-code-workflows)** `★ 3.9k` · Workflows and configurations for Claude Code built from heavy daily use.
 - **[claude-code-harness](https://github.com/Chachamaru127/claude-code-harness)** `★ 3.2k` · Autonomous plan, work and review cycle for Claude Code, packaged as a development harness.
@@ -260,7 +260,7 @@ Configs, hooks and ports that make a harness yours.
 - **[claude-config](https://github.com/solatis/claude-config)** `★ 915` · Personal Claude Code customizations and configuration.
 - **[claude-forge](https://github.com/sangrokjung/claude-forge)** `★ 912` · Claude Code setup with 16 agents, 35 commands, 32 skills and 21 safety hooks in one install.
 - **[claude-modular](https://github.com/oxygen-fragment/claude-modular)** `★ 286` · Modular Claude Code framework with 30+ commands, token optimization and MCP integration.
-- **[tpavanipradeep/everything-claude-code](https://github.com/tpavanipradeep/everything-claude-code)** `★ 216` · Copy of the everything-claude-code setup for Claude Code.
+- **[tpavanipradeep/everything-claude-code](https://github.com/tpavanipradeep/everything-claude-code)** `★ 217` · Copy of the everything-claude-code setup for Claude Code.
 - **[meridian](https://github.com/markmdev/meridian)** `★ 189` · Zero-config Claude Code setup with task scaffolding, structured memory and persistent context.
 - **[rootstock-os](https://github.com/Mazhron/rootstock-os)** `★ 48` · Project operating system for Claude with lossless sessions, leaner tokens and a company of agents.
 - **[dotfiles](https://github.com/atxtechbro/dotfiles)** `★ 29` · AI-orchestration dotfiles for parallel agents, enforced principles and self-healing setups.
@@ -269,16 +269,16 @@ Configs, hooks and ports that make a harness yours.
 
 ### Claude Code hooks, status lines and mods
 
-- **[claude-hud](https://github.com/jarrodwatts/claude-hud)** `★ 29.4k` · **Top pick.** Plugin for Claude Code that shows context usage, active tools, running agents and todo progress.
+- **[claude-hud](https://github.com/jarrodwatts/claude-hud)** `★ 29.5k` · **Top pick.** Plugin for Claude Code that shows context usage, active tools, running agents and todo progress.
 - **[peon-ping](https://github.com/PeonPing/peon-ping)** `★ 5.1k` · Plays voice notifications from coding agents and IDEs to signal task events.
 - **[claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery)** `★ 4k` · Guide and examples for mastering Claude Code hooks.
+- **[heard](https://github.com/heardlabs/heard)** `★ 2k` · Local voice layer for Claude Code and Codex on macOS that reads your coding agent's progress aloud.
 - **[claude-code-prompt-improver](https://github.com/severity1/claude-code-prompt-improver)** `★ 2k` · Claude Code hook that turns vague prompts into precise ones.
-- **[heard](https://github.com/heardlabs/heard)** `★ 1.8k` · Local voice layer for Claude Code and Codex on macOS that reads your coding agent's progress aloud.
 - **[awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods)** `★ 1.2k` · Curated list of Claude Code mods that states what each one can access before install.
-- **[claude-dashboard](https://github.com/uppinote20/claude-dashboard)** `★ 591` · Status line plugin for Claude Code showing context use, API rate limits and cost.
+- **[claude-dashboard](https://github.com/uppinote20/claude-dashboard)** `★ 590` · Status line plugin for Claude Code showing context use, API rate limits and cost.
 - **[effortless](https://github.com/HeyCubit/effortless)** `★ 421` · Mods for Claude Code that pick the reasoning effort per prompt and show the cache countdown.
-- **[claude-auto-retry](https://github.com/cheapestinference/claude-auto-retry)** `★ 397` · Retries Claude Code automatically after subscription rate limits and API overload errors.
-- **[claude-code-mods](https://github.com/ray-amjad/claude-code-mods)** `★ 146` · Mods for Claude Code: panes, bands, prompt guards, secret handling and memory tools.
+- **[claude-auto-retry](https://github.com/cheapestinference/claude-auto-retry)** `★ 396` · Retries Claude Code automatically after subscription rate limits and API overload errors.
+- **[claude-code-mods](https://github.com/ray-amjad/claude-code-mods)** `★ 147` · Mods for Claude Code: panes, bands, prompt guards, secret handling and memory tools.
 - **[backtalk](https://github.com/jaredrhod/backtalk)** `★ 107` · Lets you talk to Claude Code out loud and hear its answers in a real voice.
 - **[doctor-plus](https://github.com/robonuggets/doctor-plus)** `★ 91` · Claude Code health check that runs /doctor, then audits the workspace against Anthropic guidance.
 - **[jev-opus](https://github.com/WXK-AI/jev-opus)** `★ 22` · Claude Code plugin that re-decides Opus effort every step with Jev, keeping the prompt cache.
@@ -289,8 +289,8 @@ Configs, hooks and ports that make a harness yours.
 
 - **[codex-plugin-cc](https://github.com/openai/codex-plugin-cc)** `★ 36.2k` · Plugin that lets Claude Code use Codex to review code or delegate tasks.
 - **[oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** `★ 34k` · Codex extension that adds hooks, agent teams, HUDs and more.
-- **[awesome-opencode](https://github.com/awesome-opencode/awesome-opencode)** `★ 11.4k` · Curated list of plugins, themes, agents, projects and resources for OpenCode.
-- **[codex-host](https://github.com/BytePioneer-AI/codex-host)** `★ 4.4k` · Runs Pi and Claude Code directly inside Codex Desktop.
+- **[awesome-opencode](https://github.com/awesome-opencode/awesome-opencode)** `★ 11.5k` · Curated list of plugins, themes, agents, projects and resources for OpenCode.
+- **[codex-host](https://github.com/BytePioneer-AI/codex-host)** `★ 4.5k` · Runs Pi and Claude Code directly inside Codex Desktop.
 - **[lazycodex](https://github.com/code-yeongyu/lazycodex)** `★ 4k` · Codex agent harness for complex codebases with project memory, planning and verified completion.
 - **[codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux)** `★ 4k` · Unofficial repackaging of OpenAI's Linux ChatGPT desktop app as deb, RPM, pacman, AppImage and Nix.
 - **[codex-universal](https://github.com/openai/codex-universal)** `★ 1.1k` · Base Docker image used in Codex environments.
@@ -299,13 +299,13 @@ Configs, hooks and ports that make a harness yours.
 
 ### Copilot, Cursor, Gemini and Antigravity add-ons
 
-- **[awesome-copilot](https://github.com/github/awesome-copilot)** `★ 42.4k` · Community instructions, agents, skills and configurations for GitHub Copilot.
-- **[plugins](https://github.com/cursor/plugins)** `★ 27.8k` · Cursor plugin specification and official plugins.
+- **[awesome-copilot](https://github.com/github/awesome-copilot)** `★ 42.5k` · Community instructions, agents, skills and configurations for GitHub Copilot.
+- **[plugins](https://github.com/cursor/plugins)** `★ 28.1k` · Cursor plugin specification and official plugins.
 - **[copilot-sdk](https://github.com/microsoft/copilot-sdk)** `★ 10.8k` · Multi-platform SDK for embedding the GitHub Copilot agent in apps and services.
 - **[ag-kit](https://github.com/vudovn/ag-kit)** `★ 8.3k` · Antigravity-first kit with rules, skills, specialist agents, workflows, memory and a safety hook.
 - **[vibe-tools](https://github.com/eastlondoner/vibe-tools)** `★ 4.8k` · Gives Cursor Agent an AI team and advanced skills.
 - **[deepseek-v4-for-copilot](https://github.com/Vizards/deepseek-v4-for-copilot)** `★ 1.5k` · Adds DeepSeek V4 to the Copilot Chat model picker.
-- **[gemini-kit](https://github.com/nth5693/gemini-kit)** `★ 373` · 19 agents and 44 commands for Gemini CLI covering planning, testing and review.
+- **[gemini-kit](https://github.com/nth5693/gemini-kit)** `★ 372` · 19 agents and 44 commands for Gemini CLI covering planning, testing and review.
 - **[oh-my-githubcopilot](https://github.com/jmstar85/oh-my-githubcopilot)** `★ 169` · Harness for GitHub Copilot in VS Code with 28+ agents, 30+ skills and hooks.
 - **[everything-antigravity](https://github.com/krishnakanthb13/everything-antigravity)** `★ 103` · Collection of agents, task skills and coding rules for Google Antigravity.
 
@@ -319,11 +319,11 @@ Switch accounts and watch the bill.
 
 ### Account and provider switchers
 
-- **[cc-switch](https://github.com/farion1231/cc-switch)** `★ 164.1k` · **Top pick.** Cross-platform desktop app that switches providers and configs for Claude Code, Codex and OpenCode.
-- **[cc-switch-cli](https://github.com/SaladDay/cc-switch-cli)** `★ 5.7k` · CLI that switches providers and configs across Claude Code, Codex and Gemini CLI.
+- **[cc-switch](https://github.com/farion1231/cc-switch)** `★ 164.5k` · **Top pick.** Cross-platform desktop app that switches providers and configs for Claude Code, Codex and OpenCode.
+- **[cc-switch-cli](https://github.com/SaladDay/cc-switch-cli)** `★ 5.8k` · CLI that switches providers and configs across Claude Code, Codex and Gemini CLI.
 - **[codex-provider-sync](https://github.com/Dailin521/codex-provider-sync)** `★ 3.7k` · Syncs Codex session provider metadata across rollout files and SQLite state.
 - **[cc-mirror](https://github.com/numman-ali/cc-mirror)** `★ 2.3k` · Creates isolated Claude Code variants with custom providers such as Z.ai, MiniMax and OpenRouter.
-- **[codex-switcher](https://github.com/Lampese/codex-switcher)** `★ 999` · Desktop app for managing multiple OpenAI Codex CLI accounts.
+- **[codex-switcher](https://github.com/Lampese/codex-switcher)** `★ 1k` · Desktop app for managing multiple OpenAI Codex CLI accounts.
 - **[agentic-flow](https://github.com/ruvnet/agentic-flow)** `★ 855` · Lets Claude Code and the Agent SDK switch between alternative low-cost AI models.
 - **[claude-code-switch](https://github.com/foreveryh/claude-code-switch)** `★ 672` · One-command model switcher for Claude Code on the Anthropic API.
 - **[opencode-multi-auth-codex](https://github.com/floze-the-genius/opencode-multi-auth-codex)** `★ 186` · OpenCode account routing, session controls, dashboard and reliability tooling for Codex OAuth.
@@ -341,10 +341,10 @@ Switch accounts and watch the bill.
 - **[EchoBird](https://github.com/edison7009/EchoBird)** `★ 3.6k` · Manages ChatGPT, Codex CLI and Claude Code accounts and tracks quota in one place.
 - **[AntigravityQuotaWatcher](https://github.com/wusimpl/AntigravityQuotaWatcher)** `★ 2.3k` · Plugin that watches your Google Antigravity AI model quota.
 - **[sniffly](https://github.com/chiphuyen/sniffly)** `★ 1.3k` · Claude Code dashboard with usage statistics, error analysis and a shareable view.
-- **[ai-usagebar](https://github.com/akitaonrails/ai-usagebar)** `★ 855` · Rust waybar widget that shows plan and credit status for Claude, GPT, GLM and OpenRouter.
+- **[ai-usagebar](https://github.com/akitaonrails/ai-usagebar)** `★ 857` · Rust waybar widget that shows plan and credit status for Claude, GPT, GLM and OpenRouter.
 - **[token-dashboard](https://github.com/nateherkai/token-dashboard)** `★ 806` · Turns Claude Code JSONL transcripts into local token cost analytics and hotspot views.
-- **[onWatch](https://github.com/onllm-dev/onWatch)** `★ 786` · Tracks AI API quotas for Claude Code, Codex, Copilot, Antigravity, Z.ai and Synthetic in real time.
-- **[tokens](https://github.com/missuo/tokens)** `★ 540` · CLI and web leaderboard to track and compare AI coding-assistant token usage.
+- **[onWatch](https://github.com/onllm-dev/onWatch)** `★ 787` · Tracks AI API quotas for Claude Code, Codex, Copilot, Antigravity, Z.ai and Synthetic in real time.
+- **[tokens](https://github.com/missuo/tokens)** `★ 547` · CLI and web leaderboard to track and compare AI coding-assistant token usage.
 - **[usage](https://github.com/aqua5230/usage)** `★ 406` · Menu bar app showing quota, burn rate and cost for Claude Code, Codex, Antigravity and Grok CLI.
 - **[janekbaraniewski/openusage](https://github.com/janekbaraniewski/openusage)** `★ 257` · Dashboard that tracks spend and usage across Claude, Cursor, OpenRouter, Copilot and more.
 - **[tinybar](https://github.com/ThiloReintjes/tinybar)** `★ 96` · Menu-bar monitor for coding-agent subscription limits, token history and API-equivalent cost.
@@ -362,12 +362,12 @@ Run many coding agents at once without losing track.
 
 ### Parallel worktrees and boards
 
-- **[orca](https://github.com/stablyai/orca)** `★ 213.6k` · **Top pick.** Workspace for a fleet of coding and personal agents on desktop, mobile and remote runtimes.
+- **[orca](https://github.com/stablyai/orca)** `★ 217.7k` · **Top pick.** Workspace for a fleet of coding and personal agents on desktop, mobile and remote runtimes.
 - **[vibe-kanban](https://github.com/BloopAI/vibe-kanban)** `★ 29.1k` · **Top pick.** Kanban task manager for running Claude Code, Codex or other coding agents.
-- **[multica](https://github.com/multica-ai/multica)** `★ 61.8k` · Self-hostable, source-available workspace where AI coding agents pick up issues like teammates.
+- **[multica](https://github.com/multica-ai/multica)** `★ 62k` · Self-hostable, source-available workspace where AI coding agents pick up issues like teammates.
 - **[Paradev](https://github.com/ParadevAI/Paradev)** `★ 17.7k` · Agentic IDE, formerly Superset, that runs 100+ coding agents in parallel.
 - **[agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)** `★ 16.2k` · Plans, runs and supervises fleets of agents from task to merged PR.
-- **[worktrunk](https://github.com/max-sixty/worktrunk)** `★ 13.1k` · Git worktree CLI for running parallel AI coding agents.
+- **[worktrunk](https://github.com/max-sixty/worktrunk)** `★ 13.2k` · Git worktree CLI for running parallel AI coding agents.
 - **[firstmate](https://github.com/kunchenguid/firstmate)** `★ 9.8k` · Lead agent that spawns and supervises a crew of coding agents, each in a clean git worktree.
 - **[claude-squad](https://github.com/smtg-ai/claude-squad)** `★ 9k` · Manages multiple AI terminal agents such as Claude Code, Codex, OpenCode and Amp.
 - **[emdash](https://github.com/generalaction/emdash)** `★ 6.4k` · Desktop environment that runs several coding agents in parallel, each in its own worktree.
@@ -376,7 +376,7 @@ Run many coding agents at once without losing track.
 - **[ccmanager](https://github.com/kbwo/ccmanager)** `★ 1.3k` · Session manager for coding agents such as Claude Code, Gemini CLI, Codex CLI and Cursor Agent.
 - **[parallel-code](https://github.com/johannesjo/parallel-code)** `★ 1.1k` · Runs Claude Code, Codex and Gemini side by side, each in its own git worktree.
 - **[luvus](https://github.com/RizRiyz/luvus)** `★ 1k` · Rust terminal workspace that runs, watches and coordinates AI coding agents in panes and worktrees.
-- **[EnsoAI](https://github.com/J3n5en/EnsoAI)** `★ 989` · Desktop app that runs Claude, Gemini and Codex side by side, each branch in its own git worktree.
+- **[EnsoAI](https://github.com/J3n5en/EnsoAI)** `★ 988` · Desktop app that runs Claude, Gemini and Codex side by side, each branch in its own git worktree.
 - **[shep](https://github.com/shep-ai/shep)** `★ 301` · CLI that runs parallel coding agents in git worktrees, with built-in memory and an SDD flow.
 - **[vibe-tree](https://github.com/sahithvibudhi/vibe-tree)** `★ 273` · Runs parallel AI coding agents in separate git worktrees via desktop, web or CLI.
 - **[operator-oss](https://github.com/iishyfishyy/operator-oss)** `★ 211` · Runs many Claude Code or Codex sessions in parallel across projects from one screen.
@@ -387,15 +387,15 @@ Run many coding agents at once without losing track.
 
 ### Desktop and web workbenches
 
-- **[t3code](https://github.com/pingdotgg/t3code)** `★ 112.4k` · Control surface for Claude Code, Codex, Cursor and other coding agents on desktop, web and mobile.
+- **[t3code](https://github.com/pingdotgg/t3code)** `★ 114.4k` · Control surface for Claude Code, Codex, Cursor and other coding agents on desktop, web and mobile.
 - **[cmux](https://github.com/manaflow-ai/cmux)** `★ 29.3k` · Ghostty-based macOS terminal that runs several coding agents with tabs and notifications.
-- **[paseo](https://github.com/getpaseo/paseo)** `★ 28.9k` · Orchestrates multiple coding agents from desktop and mobile apps.
+- **[paseo](https://github.com/getpaseo/paseo)** `★ 29.1k` · Orchestrates multiple coding agents from desktop and mobile apps.
 - **[opcode](https://github.com/winfunc/opcode)** `★ 22.5k` · GUI app and toolkit for Claude Code to create custom agents and manage sessions.
-- **[openchamber](https://github.com/openchamber/openchamber)** `★ 14k` · Agentic development environment built on the OpenCode agent.
+- **[openchamber](https://github.com/openchamber/openchamber)** `★ 14.1k` · Agentic development environment built on the OpenCode agent.
 - **[humanlayer](https://github.com/humanlayer/humanlayer)** `★ 13.1k` · Human-in-the-loop tooling that helps AI coding agents solve hard problems in complex codebases.
 - **[openrig](https://github.com/mvschwarz/openrig)** `★ 9.2k` · Defines teams of Claude Code, Codex and Pi agents in YAML and runs them as one persistent rig.
 - **[jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui)** `★ 8.1k` · IDE GUI plugin for running Claude Code and Codex from JetBrains products.
-- **[tuios](https://github.com/Gaurav-Gosain/tuios)** `★ 7k` · Terminal window manager that tracks what coding agents are doing, with one agent inbox.
+- **[tuios](https://github.com/Gaurav-Gosain/tuios)** `★ 7.1k` · Terminal window manager that tracks what coding agents are doing, with one agent inbox.
 - **[CodePilot](https://github.com/op7418/CodePilot)** `★ 6.6k` · Multi-model AI agent desktop client with MCP and skills, controllable from your phone.
 - **[MonkeyAI](https://github.com/chaitin/MonkeyAI)** `★ 5.6k` · Team workspace for running and coordinating AI coding agents in one interface.
 - **[codeg](https://github.com/spacering-net/codeg)** `★ 5.1k` · Multi-agent coding workspace that aggregates sessions from Claude Code, Codex, OpenCode and Pi.
@@ -409,20 +409,20 @@ Run many coding agents at once without losing track.
 - **[opensessions](https://github.com/Ataraxy-Labs/opensessions)** `★ 1.3k` · Sidebar for tmux showing live session status for Amp, Claude Code, Codex and OpenCode.
 - **[Pivo](https://github.com/AgentsMesh/Pivo)** `★ 1.1k` · Task-focused development environment with a Kanban board, a terminal and AI assistance.
 - **[voicetree](https://github.com/voicetreelab/voicetree)** `★ 935` · Spatial IDE for recursive multi-agent orchestration, built like a graph view you work inside.
-- **[Codeman](https://github.com/Ark0N/Codeman)** `★ 873` · Self-hosted mission control for running Claude Code, OpenCode, Pi, Codex and Gemini CLI.
-- **[Pane](https://github.com/greenfield-inc/Pane)** `★ 755` · Desktop and CLI manager for running several coding agent CLIs in parallel, also from a phone.
+- **[Codeman](https://github.com/Ark0N/Codeman)** `★ 876` · Self-hosted mission control for running Claude Code, OpenCode, Pi, Codex and Gemini CLI.
+- **[Pane](https://github.com/greenfield-inc/Pane)** `★ 795` · Desktop and CLI manager for running several coding agent CLIs in parallel, also from a phone.
 - **[hive](https://github.com/tt-a1i/hive)** `★ 626` · Browser-based workspace where Claude Code, Codex, Gemini and OpenCode collaborate as PTY processes.
-- **[vicoa](https://github.com/vicoa-ai/vicoa)** `★ 569` · Runs and supervises a team of coding agents from desktop, mobile and VPS.
+- **[vicoa](https://github.com/vicoa-ai/vicoa)** `★ 571` · Runs and supervises a team of coding agents from desktop, mobile and VPS.
 - **[VibeAround](https://github.com/jazzenchen/VibeAround)** `★ 542` · Launches Claude Code, Codex CLI, Gemini CLI, Pi Agent and more from one place.
-- **[Dodaios](https://github.com/Dodaios/Dodaios)** `★ 504` · Desktop app running ten coding agents with voice control, checked diffs and self-improvement.
-- **[wmux](https://github.com/openwong2kim/wmux)** `★ 487` · Agent development environment that multiplexes terminals, git worktrees and browsers for agents.
+- **[Dodaios](https://github.com/Dodaios/Dodaios)** `★ 514` · Desktop app running ten coding agents with voice control, checked diffs and self-improvement.
+- **[wmux](https://github.com/openwong2kim/wmux)** `★ 490` · Agent development environment that multiplexes terminals, git worktrees and browsers for agents.
 - **[keel](https://github.com/codejunkie99/keel)** `★ 391` · Local-first macOS coding workspace using local Laya and optional Jev for decision selection.
 - **[canopy](https://github.com/Miosa-osa/canopy)** `★ 234` · Desktop workspace that keeps terminal sessions, agent runtimes and git worktrees across restarts.
 - **[bettercode](https://github.com/kerim0x1/bettercode)** `★ 146` · Desktop workspace that runs Claude Code, Codex, Cursor Agent and Grok side by side.
 - **[campfire](https://github.com/stretchcloud/campfire)** `★ 125` · Collaborative web platform for AI coding agents, with collective intelligence layers.
 - **[realm](https://github.com/31Carlton7/realm)** `★ 120` · Local-first macOS workspace and control plane for running all your coding agents in one place.
 - **[gastown-gui](https://github.com/web3dev1337/gastown-gui)** `★ 96` · Web GUI for the Gas Town multi-agent orchestrator.
-- **[t3code-docker](https://github.com/dizys/t3code-docker)** `★ 83` · Packs T3 Code with coding agents, toolchains and a headless browser into one Docker image.
+- **[t3code-docker](https://github.com/dizys/t3code-docker)** `★ 88` · Packs T3 Code with coding agents, toolchains and a headless browser into one Docker image.
 - **[coven](https://github.com/OpenCoven/coven)** `★ 81` · Local runtime that runs Codex, Claude Code and Copilot CLI sessions inside project boundaries.
 - **[flow](https://github.com/samyakkkk/flow)** `★ 75` · Workspace for coding agents that captures each session into a searchable project brain.
 - **[openfde](https://github.com/memovai/openfde)** `★ 71` · AI workspace for forward-deployed engineers that runs Claude Code or Codex in task worktrees.
@@ -431,13 +431,13 @@ Run many coding agents at once without losing track.
 
 ### Mobile and web access
 
-- **[claudecodeui](https://github.com/siteboon/claudecodeui)** `★ 15.1k` · **Top pick.** Open-source web UI to run and manage Claude Code, Codex, Cursor CLI and OpenCode remotely.
+- **[claudecodeui](https://github.com/siteboon/claudecodeui)** `★ 15.2k` · **Top pick.** Open-source web UI to run and manage Claude Code, Codex, Cursor CLI and OpenCode remotely.
 - **[hapi](https://github.com/tiann/hapi)** `★ 5.7k` · App to run and watch Codex, Claude Code, OpenCode and other coding agents from anywhere.
 - **[vibetunnel](https://github.com/amantus-ai/vibetunnel)** `★ 4.7k` · Turns any browser into a terminal so you can command your agents on the go.
 - **[Lody](https://github.com/LodyAI/Lody)** `★ 2.2k` · Shares coding agent sessions with a team across phone and desktop clients.
 - **[sozoro](https://github.com/K9i-0/sozoro)** `★ 1.1k` · Lets you run Codex and Claude coding agents on your machine and drive them from a phone.
 - **[Mobile-Harness](https://github.com/techjarves/Mobile-Harness)** `★ 1.1k` · Runs Claude Code on Android with chat, shell, file edits and diff review.
-- **[chums](https://github.com/lcoutodemos/chums)** `★ 344` · Apple Watch and iPhone app to talk to Claude Code and Codex agents, each shown as a character.
+- **[chums](https://github.com/lcoutodemos/chums)** `★ 343` · Apple Watch and iPhone app to talk to Claude Code and Codex agents, each shown as a character.
 - **[tlive](https://github.com/y49/tlive)** `★ 215` · Self-hosted remote approvals and live monitoring for Claude Code and Codex via Telegram or web.
 - **[mobilecli](https://github.com/MobileCLI/mobilecli)** `★ 97` · Lets you drive and watch Claude Code, Codex and other AI CLI tools from a phone.
 
@@ -445,9 +445,9 @@ Run many coding agents at once without losing track.
 
 - **[gastown](https://github.com/gastownhall/gastown)** `★ 19.2k` · Multi-agent workspace manager for running many coding agents together.
 - **[background-agents](https://github.com/open-inspect/background-agents)** `★ 3.6k` · Open-source system for running coding agents in the background in the cloud.
-- **[cloudroom](https://github.com/davidondrej/cloudroom)** `★ 3k` · Self-hostable Rust runtime that runs Claude Code, Codex and Pi in the cloud.
+- **[cloudroom](https://github.com/davidondrej/cloudroom)** `★ 3.1k` · Self-hostable Rust runtime that runs Claude Code, Codex and Pi in the cloud.
 - **[helixml/helix](https://github.com/helixml/helix)** `★ 833` · Private agent fleet with spec coding where each agent gets its own GPU-accelerated desktop.
-- **[vmbridge](https://github.com/vkpdeveloper/vmbridge)** `★ 111` · Runs coding agents on per-project cloud VMs that sleep when idle and wake on messages.
+- **[vmbridge](https://github.com/vkpdeveloper/vmbridge)** `★ 122` · Runs coding agents on per-project cloud VMs that sleep when idle and wake on messages.
 - **[gastown-remote](https://github.com/numman-ali/gastown-remote)** `★ 38` · Deploys Gas Town to a VPS for always-on agent orchestration, reachable over Tailscale.
 
 ### Councils and second opinions
@@ -455,16 +455,16 @@ Run many coding agents at once without losing track.
 - **[claude-octopus](https://github.com/nyldn/claude-octopus)** `★ 4.6k` · Runs several AI models on the same task and surfaces their disagreements before shipping.
 - **[council](https://github.com/chaseai-yt/council)** `★ 4k` · Gets Claude Code, Codex and Gemini CLIs to review, debate and hand off work to each other.
 - **[claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge)** `★ 3.7k` · Visible multi-agent CLI workspace that mixes Codex, Claude, Gemini and other agent CLIs.
-- **[delegate-skills](https://github.com/amElnagdy/delegate-skills)** `★ 2.9k` · Skills that hand a coding task to another agent CLI so you review the diff and land the commit.
+- **[delegate-skills](https://github.com/amElnagdy/delegate-skills)** `★ 3k` · Skills that hand a coding task to another agent CLI so you review the diff and land the commit.
 - **[agmsg](https://github.com/fujibee/agmsg)** `★ 1.6k` · Lets Claude Code, Codex, Gemini and Copilot agents message each other via Bash and SQLite.
 - **[skill-codex](https://github.com/skills-directory/skill-codex)** `★ 1.5k` · Claude Code skill that delegates prompts to Codex.
 - **[claude-council](https://github.com/hex/claude-council)** `★ 1k` · Claude Code plugin that asks several AI coding agents one question and shows answers side by side.
-- **[squad](https://github.com/mco-org/squad)** `★ 863` · Terminal tool for collaboration between multiple AI agents.
-- **[mco](https://github.com/mco-org/mco)** `★ 576` · CLI that runs several coding agents and models in parallel and compares their raw answers.
-- **[t3-pstack](https://github.com/chhoumann/t3-pstack)** `★ 424` · Runs panels and fan-outs across Claude, GPT and Grok inside T3 Code.
+- **[squad](https://github.com/mco-org/squad)** `★ 862` · Terminal tool for collaboration between multiple AI agents.
+- **[mco](https://github.com/mco-org/mco)** `★ 578` · CLI that runs several coding agents and models in parallel and compares their raw answers.
+- **[t3-pstack](https://github.com/chhoumann/t3-pstack)** `★ 437` · Runs panels and fan-outs across Claude, GPT and Grok inside T3 Code.
 - **[kimi-first](https://github.com/boringmarketer/kimi-first)** `★ 53` · Claude Code skill that hands implementation work to the Kimi Code CLI and verifies the result.
 - **[sync](https://github.com/AgriciDaniel/sync)** `★ 34` · Evidence-gated council orchestration between Claude and Codex.
-- **[agent-worker](https://github.com/tt-a1i/agent-worker)** `★ 29` · Skill that runs local coding CLIs as background workers and cross-model reviewers.
+- **[agent-worker](https://github.com/tt-a1i/agent-worker)** `★ 30` · Skill that runs local coding CLIs as background workers and cross-model reviewers.
 - **[aqua](https://github.com/vignesh07/aqua)** `★ 26` · Agent-agnostic coordinator for CLI AI agents such as Claude Code and Codex.
 
 <sub><a href="#contents">back to contents</a></sub>
@@ -477,8 +477,8 @@ Turn agents into a repeatable delivery pipeline.
 
 ### Specs and task plans
 
-- **[spec-kit](https://github.com/github/spec-kit)** `★ 157k` · **Top pick.** Toolkit for spec-driven development with coding agents.
-- **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** `★ 77.8k` · Spec-driven development for AI coding assistants.
+- **[spec-kit](https://github.com/github/spec-kit)** `★ 157.3k` · **Top pick.** Toolkit for spec-driven development with coding agents.
+- **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** `★ 77.9k` · Spec-driven development for AI coding assistants.
 - **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** `★ 28.8k` · Persistent markdown plans for coding agents that survive crashes and recover sessions.
 - **[claude-task-master](https://github.com/eyaltoledano/claude-task-master)** `★ 28.7k` · AI-powered task management system for Cursor, Lovable, Windsurf, Roo and other agents.
 - **[Trellis](https://github.com/mindfold-ai/Trellis)** `★ 15.2k` · Engineering framework for AI coding that keeps specs, tasks and memory in the repo for any agent.
@@ -512,14 +512,14 @@ Turn agents into a repeatable delivery pipeline.
 - **[ouroboros](https://github.com/Q00/ouroboros)** `★ 6.5k` · Agent OS for AI coding workflows with interview gates, staged evaluation and an evolution loop.
 - **[loopy](https://github.com/Forward-Future/loopy)** `★ 3.3k` · Library of practical agent loops plus an installable skill to find, adapt and design them.
 - **[loom](https://github.com/valkor-ai/loom)** `★ 1.7k` · Delivery plugin for Codex, Claude Code and OpenCode that plans, builds, checks and repairs a change.
-- **[PolyArch/humanize](https://github.com/PolyArch/humanize)** `★ 1.6k` · Claude Code plugin for Ralph-style loops with independent Codex review, called RLCR.
+- **[PolyArch/humanize](https://github.com/PolyArch/humanize)** `★ 1.7k` · Claude Code plugin for Ralph-style loops with independent Codex review, called RLCR.
 - **[gauntlet-loop](https://github.com/robonuggets/gauntlet-loop)** `★ 1.4k` · Turns a goal into a prompt that makes an agent set a quality bar and run builder and critic pairs.
 - **[skills](https://github.com/AI-Builder-Club/skills)** `★ 1.3k` · Claude Code skills for codebase harnesses and loop engineering.
-- **[ralph-loop-agent](https://github.com/vercel-labs/ralph-loop-agent)** `★ 855` · Continuous autonomy loop agent for the AI SDK.
-- **[codex-autoresearch](https://github.com/TheGreenCedar/codex-autoresearch)** `★ 841` · Codex plugin that runs optimization loops against a measurable target inside a codebase.
+- **[ralph-loop-agent](https://github.com/vercel-labs/ralph-loop-agent)** `★ 854` · Continuous autonomy loop agent for the AI SDK.
+- **[codex-autoresearch](https://github.com/TheGreenCedar/codex-autoresearch)** `★ 840` · Codex plugin that runs optimization loops against a measurable target inside a codebase.
 - **[architect-loop](https://github.com/DanMcInerney/architect-loop)** `★ 630` · Goal loop where a stronger model designs and reviews while a cheaper model builds.
 - **[infinite-agentic-loop](https://github.com/disler/infinite-agentic-loop)** `★ 623` · Experiment showing an infinite agentic loop built from two prompts in Claude Code.
-- **[humanfia/humanize](https://github.com/humanfia/humanize)** `★ 547` · Agent flow system for coding agents such as Claude Code and Codex, built for heavy token use.
+- **[humanfia/humanize](https://github.com/humanfia/humanize)** `★ 555` · Agent flow system for coding agents such as Claude Code and Codex, built for heavy token use.
 - **[mikeyobrien/autoloop](https://github.com/mikeyobrien/autoloop)** `★ 72` · Loop harness for long-running agent work with inspectable runs and presets.
 - **[AutoPMF](https://github.com/fabriciobloisi/AutoPMF)** `★ 52` · AI news app with an AutoLoop for product-market fit, steered by ControlNews.md and run on Claude.
 - **[menonpg/autoloop](https://github.com/menonpg/autoloop)** `★ 43` · Autoresearch-style loop for autonomous, iterative improvement of any system.
@@ -531,26 +531,26 @@ Turn agents into a repeatable delivery pipeline.
 ### Software factories
 
 - **[Archon](https://github.com/coleam00/Archon)** `★ 24.2k` · **Top pick.** Open-source harness builder that makes AI coding deterministic and repeatable.
-- **[claude-code-action](https://github.com/anthropics/claude-code-action)** `★ 10.8k` · GitHub Action that runs Claude Code on issues and pull requests.
+- **[claude-code-action](https://github.com/anthropics/claude-code-action)** `★ 11.2k` · GitHub Action that runs Claude Code on issues and pull requests.
 - **[superplane](https://github.com/superplanehq/superplane)** `★ 10.7k` · Open-source factory for one-shot engineering with coding agents.
 - **[gh-aw](https://github.com/github/gh-aw)** `★ 5.9k` · Agentic workflows that run coding agents inside GitHub Actions.
 - **[fabro](https://github.com/fabro-sh/fabro)** `★ 2k` · Open-source dark software factory for expert engineers.
 - **[Fusion](https://github.com/Runfusion/Fusion)** `★ 1.4k` · Software factory of multi-node agents that build software around the clock.
 - **[eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template)** `★ 1.2k` · Template for Foreman, an eve software factory.
 - **[super-simple-software-factory](https://github.com/disler/super-simple-software-factory)** `★ 1.1k` · Agents-plus-code workflows packaged as one skill that can be stamped into any repo.
-- **[CodeAF](https://github.com/Agent-Field/CodeAF)** `★ 993` · Software factory that runs coding agents on open-weight models.
-- **[foreman](https://github.com/thruwire/foreman)** `★ 869` · Supervisor that watches coding agents such as Codex and OpenCode with decision models.
+- **[CodeAF](https://github.com/Agent-Field/CodeAF)** `★ 994` · Software factory that runs coding agents on open-weight models.
+- **[foreman](https://github.com/thruwire/foreman)** `★ 870` · Supervisor that watches coding agents such as Codex and OpenCode with decision models.
 - **[pullboard](https://github.com/pullboard-dev/pullboard)** `★ 868` · Governed coding agents build from approved specs, with a second agent verifying before merge.
-- **[machinist](https://github.com/owainlewis/machinist)** `★ 664` · Infrastructure for running coding-agent software factories with Claude Code and Codex.
-- **[coleam00/ai-software-factory](https://github.com/coleam00/ai-software-factory)** `★ 605` · Software factory where you plan the release, agents build and review it, and you test in staging.
-- **[factory](https://github.com/addyosmani/factory)** `★ 481` · Reference software factory for Claude Code and Codex.
+- **[machinist](https://github.com/owainlewis/machinist)** `★ 670` · Infrastructure for running coding-agent software factories with Claude Code and Codex.
+- **[coleam00/ai-software-factory](https://github.com/coleam00/ai-software-factory)** `★ 609` · Software factory where you plan the release, agents build and review it, and you test in staging.
+- **[factory](https://github.com/addyosmani/factory)** `★ 486` · Reference software factory for Claude Code and Codex.
 - **[agentops](https://github.com/boshu2/agentops)** `★ 469` · DevOps-style discipline for coding agents: shape the work, track it as a graph, judge each change.
 - **[Finn-loop](https://github.com/finna/Finn-loop)** `★ 328` · Three-skill AI software factory for Claude Code covering spec, build and review.
 - **[oz-for-oss](https://github.com/warpdotdev/oz-for-oss)** `★ 326` · GitHub workflows and skills for agents and maintainers to collaborate on open-source projects.
 - **[piomin/ai-software-factory](https://github.com/piomin/ai-software-factory)** `★ 311` · Software factory on Kubernetes that runs coding agents with Tekton pipelines and vLLM models.
-- **[esf](https://github.com/mitkox/esf)** `★ 257` · Self-hosted, local-first software factory that runs AI coding agents to ship engineering work.
+- **[esf](https://github.com/mitkox/esf)** `★ 260` · Self-hosted, local-first software factory that runs AI coding agents to ship engineering work.
 - **[agentic-os](https://github.com/KbWen/agentic-os)** `★ 254` · Governance framework that runs AI coding agents through plan, build, review, test and ship steps.
-- **[awesome-software-factories](https://github.com/varun1505/awesome-software-factories)** `★ 237` · Curated list of software, agent and dark factories that run coding agents autonomously.
+- **[awesome-software-factories](https://github.com/varun1505/awesome-software-factories)** `★ 238` · Curated list of software, agent and dark factories that run coding agents autonomously.
 - **[ai-coding-factory](https://github.com/mitkox/ai-coding-factory)** `★ 191` · Software factory that runs AI coding agents in place of outsourced development vendors.
 - **[production-grade](https://github.com/nagisanzenin/production-grade)** `★ 185` · Claude Code plugin with 14 skills that run an autonomous SaaS build pipeline.
 - **[dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment)** `★ 179` · Repository that ships its own code through AI workflows that triage, implement, review and merge.
@@ -574,7 +574,7 @@ Catch what agents wrote before it ships.
 
 ### AI code review
 
-- **[open-code-review](https://github.com/alibaba/open-code-review)** `★ 61.3k` · **Top pick.** Alibaba's code review tool that combines deterministic pipelines with an LLM agent.
+- **[open-code-review](https://github.com/alibaba/open-code-review)** `★ 62.2k` · **Top pick.** Alibaba's code review tool that combines deterministic pipelines with an LLM agent.
 - **[pr-agent](https://github.com/The-PR-Agent/pr-agent)** `★ 17.3k` · **Top pick.** Open-source AI pull request reviewer that works with OpenAI, Anthropic and Ollama models.
 - **[plannotator](https://github.com/backnotprop/plannotator)** `★ 17.8k` · Annotates agent plans and code changes in a review workspace and sends feedback to the agent.
 - **[codex-security](https://github.com/openai/codex-security)** `★ 14.9k` · CLI and SDK that find, validate and propose fixes for code vulnerabilities.
@@ -590,7 +590,7 @@ Catch what agents wrote before it ships.
 - **[pullfrog](https://github.com/pullfrog/pullfrog)** `★ 1.6k` · Open-source, model-agnostic AI GitHub bot that runs in GitHub Actions with your own API keys.
 - **[peakoss/anti-slop](https://github.com/peakoss/anti-slop)** `★ 906` · GitHub action that detects and automatically closes low-quality and AI slop pull requests.
 - **[jev-review](https://github.com/devagrawal09/jev-review)** `★ 712` · Staged code-review workflow with a local dashboard, built with TypeSafe Jev.
-- **[ai-review](https://github.com/Nikita-Filonov/ai-review)** `★ 623` · AI code review tool for GitHub, GitLab, Bitbucket, Azure DevOps and Gitea.
+- **[ai-review](https://github.com/Nikita-Filonov/ai-review)** `★ 624` · AI code review tool for GitHub, GitLab, Bitbucket, Azure DevOps and Gitea.
 - **[AsyncReview](https://github.com/AsyncFuncAI/AsyncReview)** `★ 461` · Agentic code review tool inspired by DevinReview that uses Recursive Language Models.
 - **[entrix](https://github.com/phodal/entrix)** `★ 106` · Turns quality rules and architecture constraints into executable guardrails for code changes.
 - **[jev-belay](https://github.com/valentynkit/jev-belay)** `★ 45` · Claude Code Stop hook that blocks an unverified done by checking transcript evidence with Jev.
@@ -598,14 +598,14 @@ Catch what agents wrote before it ships.
 
 ### Testing and QA agents
 
-- **[artemis](https://github.com/google/artemis)** `★ 19.7k` · Google tool that turns natural-language instructions into end-to-end Android test automation.
+- **[artemis](https://github.com/google/artemis)** `★ 19.8k` · Google tool that turns natural-language instructions into end-to-end Android test automation.
 - **[e2e](https://github.com/e2e-inc/e2e)** `★ 15.4k` · End-to-end testing framework where an agent drives web and mobile apps from natural-language goals.
-- **[mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)** `★ 5.4k` · Runs Claude Code agents as parallel exploratory testers on iOS and Android phones in CI.
+- **[mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)** `★ 5.5k` · Runs Claude Code agents as parallel exploratory testers on iOS and Android phones in CI.
 - **[testsprite-cli](https://github.com/TestSprite/testsprite-cli)** `★ 5.2k` · Official TestSprite CLI for AI-powered automated testing from the terminal.
 - **[qawolf/cli](https://github.com/qawolf/cli)** `★ 3.5k` · QA Wolf end-to-end testing from your terminal, CI or AI agent.
 - **[reticle](https://github.com/reticlehq/reticle)** `★ 1.4k` · Lets AI coding agents understand and verify the apps they build.
 - **[testzeus-hercules](https://github.com/test-zeus-ai/testzeus-hercules)** `★ 1.3k` · AI agent that runs UI, API and accessibility tests without writing test code.
-- **[bowser](https://github.com/disler/bowser)** `★ 273` · Agentic browser automation and UI testing system built from composable skills and subagents.
+- **[bowser](https://github.com/disler/bowser)** `★ 272` · Agentic browser automation and UI testing system built from composable skills and subagents.
 
 ### Sessions and provenance
 
@@ -639,10 +639,10 @@ Feed agents the code and docs they need.
 
 ### Code graphs and intelligence
 
-- **[serena](https://github.com/oraios/serena)** `★ 32.5k` · **Top pick.** MCP toolkit that gives coding agents IDE-like semantic code retrieval and editing.
-- **[graphify](https://github.com/Graphify-Labs/graphify)** `★ 165k` · Turns a codebase with its docs, schemas and PDFs into a queryable knowledge graph.
-- **[Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)** `★ 97.7k` · Turns any code into an interactive knowledge graph you can explore and search.
-- **[codegraph](https://github.com/colbymchenry/codegraph)** `★ 81.2k` · Pre-indexed code knowledge graph that auto-syncs on code changes for many coding agents.
+- **[serena](https://github.com/oraios/serena)** `★ 32.6k` · **Top pick.** MCP toolkit that gives coding agents IDE-like semantic code retrieval and editing.
+- **[graphify](https://github.com/Graphify-Labs/graphify)** `★ 165.6k` · Turns a codebase with its docs, schemas and PDFs into a queryable knowledge graph.
+- **[Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)** `★ 98k` · Turns any code into an interactive knowledge graph you can explore and search.
+- **[codegraph](https://github.com/colbymchenry/codegraph)** `★ 81.3k` · Pre-indexed code knowledge graph that auto-syncs on code changes for many coding agents.
 - **[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** `★ 50.4k` · Local code intelligence connecting code, docs and infrastructure in a persistent graph for agents.
 - **[GitNexus](https://github.com/abhigyanpatwari/GitNexus)** `★ 49.3k` · Zero-server code intelligence engine that maps a codebase as a knowledge graph for agents.
 - **[code-review-graph](https://github.com/tirth8205/code-review-graph)** `★ 33.3k` · Local-first code intelligence graph that gives AI coding tools a persistent map of your codebase.
@@ -651,28 +651,28 @@ Feed agents the code and docs they need.
 - **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)** `★ 4.5k` · MCP server and CLI that index local code into a graph database to give AI assistants context.
 - **[aoci-code](https://github.com/aoci-spec/aoci-code)** `★ 3.4k` · Persistent, Git-versioned map of a codebase and its database schema for coding agents to read.
 - **[SocratiCode](https://github.com/giancarloerra/SocratiCode)** `★ 3.4k` · Codebase intelligence with hybrid search and dependency graphs, as plugin, skill or MCP.
-- **[sdl-mcp](https://github.com/GlitterKill/sdl-mcp)** `★ 510` · Symbol-graph context layer that keeps coding agents inside a token budget.
-- **[compass](https://github.com/crabbuild/compass)** `★ 176` · Local-first knowledge graph engine for code and project artifacts, written in Rust.
+- **[sdl-mcp](https://github.com/GlitterKill/sdl-mcp)** `★ 513` · Symbol-graph context layer that keeps coding agents inside a token budget.
+- **[compass](https://github.com/crabbuild/compass)** `★ 177` · Local-first knowledge graph engine for code and project artifacts, written in Rust.
 - **[tree-sitter-analyzer](https://github.com/aimasteracc/tree-sitter-analyzer)** `★ 61` · Code-intelligence MCP for AI agents with call graphs and blast radius across 13 languages.
 - **[IntentGraph](https://github.com/Raytracer76/IntentGraph)** `★ 27` · Turns a codebase into queryable function-level dependencies for AI coding agents.
-- **[mastermind](https://github.com/xcrft/mastermind)** `★ 13` · Local-first repo context for coding agents: codegraph, cited knowledge and change impact.
+- **[mastermind](https://github.com/xcrft/mastermind)** `★ 14` · Local-first repo context for coding agents: codegraph, cited knowledge and change impact.
 
 ### Semantic code search
 
 - **[claude-context](https://github.com/zilliztech/claude-context)** `★ 12.8k` · Code search MCP server that makes an entire codebase available as context for coding agents.
-- **[zvec-grep](https://github.com/zvec-ai/zvec-grep)** `★ 4.4k` · Local-first workspace search for humans and AI agents, with full-text and vector modes.
+- **[zvec-grep](https://github.com/zvec-ai/zvec-grep)** `★ 4.5k` · Local-first workspace search for humans and AI agents, with full-text and vector modes.
 - **[jevgrep](https://github.com/dzhng/jevgrep)** `★ 3.4k` · CLI for coding agents that finds relevant files and source context by asking what code does.
 - **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)** `★ 3k` · Lightweight AST-based code search CLI that speeds up coding agents.
 - **[osgrep](https://github.com/Ryandonofrio3/osgrep)** `★ 1.2k` · Open-source semantic grep that gives an AI agent search by meaning.
-- **[sgrep](https://github.com/context-dot-dev/sgrep)** `★ 349` · Local plain-English search over code and documents for agents, with no hosted index.
+- **[sgrep](https://github.com/context-dot-dev/sgrep)** `★ 351` · Local plain-English search over code and documents for agents, with no hosted index.
 - **[oce](https://github.com/oce-ai/oce)** `★ 139` · Self-hosted, ACE-compatible code retrieval service that indexes source files with cAST-aware chunks.
-- **[jegrep](https://github.com/can1357/jegrep)** `★ 130` · Semantic grep that finds code from a description, powered by Jev.
+- **[jegrep](https://github.com/can1357/jegrep)** `★ 133` · Semantic grep that finds code from a description, powered by Jev.
 - **[autodev-codebase](https://github.com/anrgct/autodev-codebase)** `★ 121` · Code semantic search tool built on vector embeddings, with an MCP server and multi-model support.
 
 ### Repo packers and live docs
 
 - **[context7](https://github.com/upstash/context7)** `★ 67k` · **Top pick.** Platform and MCP server that serves up-to-date library docs to AI coding agents.
-- **[repomix](https://github.com/yamadashy/repomix)** `★ 30.1k` · Packs an entire repository into a single AI-friendly file for use in prompts.
+- **[repomix](https://github.com/yamadashy/repomix)** `★ 30.2k` · Packs an entire repository into a single AI-friendly file for use in prompts.
 - **[deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open)** `★ 18.7k` · Open-source DeepWiki that generates AI wikis for GitHub, GitLab and Bitbucket repositories.
 - **[openwiki](https://github.com/langchain-ai/openwiki)** `★ 18.5k` · CLI that writes and maintains agent documentation for your codebase.
 - **[gitingest](https://github.com/coderamp-labs/gitingest)** `★ 16.4k` · Turns any GitHub URL into a prompt-friendly extract of a codebase.
@@ -686,7 +686,7 @@ Feed agents the code and docs they need.
 - **[repoprompt-ce](https://github.com/repoprompt/repoprompt-ce)** `★ 1k` · Native macOS context-engineering app for AI coding agents, with an MCP CLI.
 - **[RepoToTextForLLMs](https://github.com/Doriandarko/RepoToTextForLLMs)** `★ 794` · Fetches a GitHub repository's READMEs, structure and non-binary files as text for LLM analysis.
 - **[RepoToText](https://github.com/JeremiahPetersen/RepoToText)** `★ 578` · Turns an entire GitHub repo into one organized text file for use with LLMs.
-- **[AutoDoc-ChatGPT](https://github.com/awekrx/AutoDoc-ChatGPT)** `★ 389` · Python script that uses ChatGPT to generate documentation for code automatically.
+- **[AutoDoc-ChatGPT](https://github.com/awekrx/AutoDoc-ChatGPT)** `★ 388` · Python script that uses ChatGPT to generate documentation for code automatically.
 - **[GenerateAgents.md](https://github.com/originalankur/GenerateAgents.md)** `★ 262` · Generates an Agents.md for LLMs using DSPy's recursive language model.
 - **[dash-mcp-server](https://github.com/Kapeli/dash-mcp-server)** `★ 192` · MCP server that gives agents access to Dash, the macOS API documentation browser.
 - **[RepoChat-200k](https://github.com/chenran-627/RepoChat-200k)** `★ 171` · Chat with a GitHub repo through Claude's 200k context window instead of RAG.
@@ -694,27 +694,27 @@ Feed agents the code and docs they need.
 
 ### Token savers
 
-- **[rtk](https://github.com/rtk-ai/rtk)** `★ 91.2k` · **Top pick.** CLI proxy that cuts the tokens agents spend on dev commands.
-- **[caveman](https://github.com/JuliusBrussee/caveman)** `★ 128.8k` · Skill and proxy that cuts coding-agent tokens by about 65% by talking like a caveman.
-- **[headroom](https://github.com/headroomlabs-ai/headroom)** `★ 82.6k` · Compresses tool outputs, logs, files and RAG chunks before they reach the LLM to save tokens.
-- **[context-mode](https://github.com/mksglu/context-mode)** `★ 44.5k` · Cuts coding-agent context use by sandboxing tool output and persisting session memory.
-- **[billion-context](https://github.com/ranxianglei/billion-context)** `★ 9.7k` · Context-compression plugin that keeps long agent sessions and small context windows usable.
+- **[rtk](https://github.com/rtk-ai/rtk)** `★ 91.4k` · **Top pick.** CLI proxy that cuts the tokens agents spend on dev commands.
+- **[caveman](https://github.com/JuliusBrussee/caveman)** `★ 129.1k` · Skill and proxy that cuts coding-agent tokens by about 65% by talking like a caveman.
+- **[headroom](https://github.com/headroomlabs-ai/headroom)** `★ 82.7k` · Compresses tool outputs, logs, files and RAG chunks before they reach the LLM to save tokens.
+- **[context-mode](https://github.com/mksglu/context-mode)** `★ 44.9k` · Cuts coding-agent context use by sandboxing tool output and persisting session memory.
+- **[billion-context](https://github.com/ranxianglei/billion-context)** `★ 9.8k` · Context-compression plugin that keeps long agent sessions and small context windows usable.
 - **[TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** `★ 9.7k` · Cuts coding-agent token costs through experience-driven black-box cost control.
 - **[fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction)** `★ 8.1k` · Claude Code plugin that drops stale tool output with Jev instead of writing a compaction summary.
 - **[claude-token-efficient](https://github.com/drona23/claude-token-efficient)** `★ 6.4k` · Single CLAUDE.md file that keeps Claude responses terse to cut output verbosity.
 - **[opencode-dynamic-context-pruning](https://github.com/Tarquinen/opencode-dynamic-context-pruning)** `★ 4.6k` · OpenCode plugin that prunes conversation context to cut token usage.
 - **[lean-ctx](https://github.com/yvgude/lean-ctx)** `★ 4.1k` · Selects task-relevant context for coding agents, exposed via CLI, MCP and hooks.
 - **[Chisle](https://github.com/JayPokale/Chisle)** `★ 1.4k` · Cuts a coding agent's token use with terse prose, YAGNI-first code and tool-output compression.
-- **[context-attachment-manager](https://github.com/chipfighter/context-attachment-manager)** `★ 982` · Keeps long image chats in Codex and Claude fast by pulling back only the images needed.
-- **[claude-token-optimizer](https://github.com/nadimtuhin/claude-token-optimizer)** `★ 693` · CLI that sets up a small CLAUDE.md with on-demand docs to cut tokens loaded at session start.
-- **[tokenjuice](https://github.com/vincentkoc/tokenjuice)** `★ 558` · Compacts terminal output to cut token use in agent workflows, as a CLI or agent extension.
+- **[context-attachment-manager](https://github.com/chipfighter/context-attachment-manager)** `★ 1k` · Keeps long image chats in Codex and Claude fast by pulling back only the images needed.
+- **[claude-token-optimizer](https://github.com/nadimtuhin/claude-token-optimizer)** `★ 695` · CLI that sets up a small CLAUDE.md with on-demand docs to cut tokens loaded at session start.
+- **[tokenjuice](https://github.com/vincentkoc/tokenjuice)** `★ 559` · Compacts terminal output to cut token use in agent workflows, as a CLI or agent extension.
 - **[Astra-Ares](https://github.com/miuuyy/Astra-Ares)** `★ 315` · Adaptive reasoning effort for Codex tasks, powered by Jev to reduce token usage.
 - **[claude-context-optimizer](https://github.com/egorfedorov/claude-context-optimizer)** `★ 164` · Claude Code plugin that tracks token usage and wasted context to cut API costs.
 - **[Supercompress](https://github.com/Supercompress/Supercompress)** `★ 157` · Query-aware context compression for LLMs and coding agents, cutting about 65% of input tokens.
 - **[sgaabdu4/claude-code-tips](https://github.com/sgaabdu4/claude-code-tips)** `★ 96` · Token-saving stack for Claude Code: context-mode, RTK, Headroom, Caveman and hooks.
 - **[rlm-rs](https://github.com/zircote/rlm-rs)** `★ 64` · Rust CLI that brings the Recursive Language Model pattern to Claude Code for very large documents.
 - **[cache-audit](https://github.com/ussumant/cache-audit)** `★ 62` · Claude Code skill that audits a setup against six prompt-caching rules.
-- **[token-reducer](https://github.com/Madhan230205/token-reducer)** `★ 59` · Local-first context compression plugin that cuts Claude Code token usage.
+- **[token-reducer](https://github.com/Madhan230205/token-reducer)** `★ 60` · Local-first context compression plugin that cuts Claude Code token usage.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -726,16 +726,16 @@ Guides, courses and curated lists for working with coding agents.
 
 ### Claude Code guides
 
-- **[awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** `★ 60.8k` · **Top pick.** Curated list of skills, agents, status lines, plugins and tooling for Claude Code.
-- **[claude-howto](https://github.com/luongnv89/claude-howto)** `★ 48.1k` · **Top pick.** Visual, example-driven guide to Claude Code with copy-paste templates.
-- **[claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** `★ 75.9k` · Best-practice guide for Claude Code, from vibe coding to agentic engineering.
+- **[awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** `★ 60.9k` · **Top pick.** Curated list of skills, agents, status lines, plugins and tooling for Claude Code.
+- **[claude-howto](https://github.com/luongnv89/claude-howto)** `★ 48.2k` · **Top pick.** Visual, example-driven guide to Claude Code with copy-paste templates.
+- **[claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** `★ 76.5k` · Best-practice guide for Claude Code, from vibe coding to agentic engineering.
 - **[ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips)** `★ 10.5k` · 45+ tips for getting the most out of Claude Code, from basics to advanced.
 - **[claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)** `★ 7.8k` · Claude Code guide covering agentic workflows, hooks, skills, MCP servers and quizzes.
 - **[zebbern/claude-code-guide](https://github.com/zebbern/claude-code-guide)** `★ 4.8k` · Guide to Claude Code setup, commands, workflows, agents, skills and tips, beginner to power user.
 - **[Claude-Code-Quest](https://github.com/wesammustafa/Claude-Code-Quest)** `★ 3.8k` · Claude Code guide in three levels, beginner to advanced, with hands-on lessons.
 - **[Cranot/claude-code-guide](https://github.com/Cranot/claude-code-guide)** `★ 2.9k` · Claude Code CLI guide that is auto-updated every two days.
 - **[claude-code-engineering](https://github.com/huangjia2019/claude-code-engineering)** `★ 1.2k` · Course repo on using Claude Code for real engineering work, not just writing code.
-- **[ai-os-maps-guide](https://github.com/pavrus117/ai-os-maps-guide)** `★ 394` · Guide and one prompt per layer for building a personal AI OS on Claude Code.
+- **[ai-os-maps-guide](https://github.com/pavrus117/ai-os-maps-guide)** `★ 395` · Guide and one prompt per layer for building a personal AI OS on Claude Code.
 - **[claude-code-is-programmable](https://github.com/disler/claude-code-is-programmable)** `★ 313` · Examples of using Claude Code as a programmable agentic coding tool to scale compute.
 - **[claude-code-docs](https://github.com/thevibeworks/claude-code-docs)** `★ 187` · Markdown archive of Anthropic's builder docs, refreshed four times daily.
 - **[claude-mods-brain](https://github.com/AgriciDaniel/claude-mods-brain)** `★ 26` · Source-cited Obsidian knowledge base on how Claude Code mods work and how to build them.
@@ -750,9 +750,9 @@ Guides, courses and curated lists for working with coding agents.
 ### Harness and context engineering
 
 - **[learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering)** `★ 27.6k` · **Top pick.** Beginner tutorial on harness engineering, from zero to one.
-- **[Context-Engineering](https://github.com/jasontang-ai/Context-Engineering)** `★ 9.3k` · First-principles handbook on context engineering: designing, orchestrating and optimizing context.
+- **[Context-Engineering](https://github.com/jasontang-ai/Context-Engineering)** `★ 9.4k` · First-principles handbook on context engineering: designing, orchestrating and optimizing context.
 - **[deusyu/harness-engineering](https://github.com/deusyu/harness-engineering)** `★ 6.4k` · Chinese-language study guide to harness engineering, from concepts to independent practice.
-- **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)** `★ 5.4k` · Curated list on AI agent harness engineering: tools, patterns, evals, memory, MCP and observability.
+- **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)** `★ 5.5k` · Curated list on AI agent harness engineering: tools, patterns, evals, memory, MCP and observability.
 - **[walkinglabs/awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering)** `★ 4.9k` · Curated tools and guides for harness engineering.
 - **[Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering)** `★ 3.4k` · Survey with hundreds of papers on context engineering, from prompting to production AI systems.
 - **[lopopolo/harness-engineering](https://github.com/lopopolo/harness-engineering)** `★ 2.8k` · Anthology, field guide and agent context bundle on harness engineering.
@@ -765,8 +765,8 @@ Guides, courses and curated lists for working with coding agents.
 - **[vibe-vibe](https://github.com/datawhalechina/vibe-vibe)** `★ 6.3k` · Systematic vibe coding tutorial from zero to full-stack.
 - **[awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding)** `★ 5.5k` · Curated list of vibe coding references for collaborating with AI to write code.
 - **[vibe-coding](https://github.com/EnzeD/vibe-coding)** `★ 4.8k` · Guide to vibe coding with Claude Code and Codex.
-- **[how-to-vibecoding](https://github.com/1EchA/how-to-vibecoding)** `★ 950` · Chinese tutorial series on vibe coding, from setup to multi-agent work with MCP and Skills.
-- **[vibe](https://github.com/di-sukharev/vibe)** `★ 843` · Russian-language template for vibe coding web and mobile apps, sites and admin panels.
+- **[how-to-vibecoding](https://github.com/1EchA/how-to-vibecoding)** `★ 951` · Chinese tutorial series on vibe coding, from setup to multi-agent work with MCP and Skills.
+- **[vibe](https://github.com/di-sukharev/vibe)** `★ 862` · Russian-language template for vibe coding web and mobile apps, sites and admin panels.
 - **[next-ai-starter](https://github.com/kleneway/next-ai-starter)** `★ 510` · Next.js starter kit optimized for building applications with AI coding tools.
 - **[awesome-vibe-coding-guide](https://github.com/analyticalrohit/awesome-vibe-coding-guide)** `★ 389` · Guide to vibe coding with best practices and tips for controlled AI-assisted coding.
 - **[nextjs-ai-optimized-codebase](https://github.com/dynamous-business/nextjs-ai-optimized-codebase)** `★ 17` · Next.js starter codebase structured for AI coding assistants such as Claude Code.
@@ -776,7 +776,7 @@ Guides, courses and curated lists for working with coding agents.
 
 ## The Wellux awesome family
 
-Every list comes from the same 7,513 starred repos, sorted by the job they do. Each repo has exactly one home.
+Every list comes from the same 7,512 starred repos, sorted by the job they do. Each repo has exactly one home.
 
 | List | What is inside | Repos |
 |:---|:---|---:|
@@ -786,7 +786,7 @@ Every list comes from the same 7,513 starred repos, sorted by the job they do. E
 | **[awesome-mcp-connectors](https://github.com/Wellux/awesome-mcp-connectors)** | MCP servers, gateways, connectors, agent CLIs, browser and computer use and web data that give agents hands. | 276 |
 | **[awesome-agent-memory](https://github.com/Wellux/awesome-agent-memory)** | Memory layers, RAG, vector search, document parsing, second brains and research agents, so agents stop forgetting. | 317 |
 | **[awesome-agent-engineering](https://github.com/Wellux/awesome-agent-engineering)** | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 430 |
-| **[awesome-ai-models](https://github.com/Wellux/awesome-ai-models)** | Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics. | 634 |
+| **[awesome-ai-models](https://github.com/Wellux/awesome-ai-models)** | Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics. | 633 |
 | **[awesome-ai-creator-stack](https://github.com/Wellux/awesome-ai-creator-stack)** | Open-source AI tools and agent skills for creators: voice, video, motion, images, 3D, design, slides and writing. | 476 |
 | **[awesome-ai-at-work](https://github.com/Wellux/awesome-ai-at-work)** | AI agents, apps and skills for real work: research, finance, marketing, sales, office, data, careers and industries. | 240 |
 
@@ -800,7 +800,7 @@ Every list comes from the same 7,513 starred repos, sorted by the job they do. E
 4. Inside a section: top picks first, then by stars.
 5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
-Star counts as of 2026-12-26. 19 archived repos are left out.
+Star counts as of 2026-12-28. 19 archived repos are left out.
 
 ## Contribute
 
